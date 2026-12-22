@@ -131,11 +131,16 @@ email: "donnesimon@gmail.com"
 ##################
 
 social:
-  # - title: "twitter"
   - title: "github"
+    label: "GitHub"
     url: "https://github.com/DonnEssime"
-  - title: "rss"
-    url: "/feed.xml"
+  # TODO: replace with the real LinkedIn profile URL
+  - title: "linkedin"
+    label: "LinkedIn"
+    url: "https://www.linkedin.com/in/REPLACE-WITH-YOUR-PROFILE"
+  - title: "graduation-cap"
+    label: "Google Scholar"
+    url: "https://scholar.google.com/citations?user=c1LmfR0AAAAJ"
 
 ############
 # 404 page #
@@ -152,7 +157,6 @@ social:
 pages_list:
   About: 'about'
   Research: 'papers'
-  Contact: 'contact'
 
 # Exclusion list from the generated _site
 
