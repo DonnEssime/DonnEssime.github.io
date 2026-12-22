@@ -45,6 +45,22 @@
             </li>
           {% endfor %}
         {% endif %}
+
+        <!-- Social / contact buttons -->
+        {% for network in site.social %}
+          <li>
+            <a href="{{ network.url }}" target="_blank" rel="noopener" title="{{ network.label }}" aria-label="{{ network.label }}"><i class="fa fa-{{ network.title }} fa-lg fa-fw"></i></a>
+          </li>
+        {% endfor %}
+        {% assign mail = site.email | split: '@' %}
+        <li>
+          <a href="#" class="mail-link" data-u="{{ mail[0] }}" data-d="{{ mail[1] }}" title="Email" aria-label="Email"><i class="fa fa-envelope fa-lg fa-fw"></i></a>
+        </li>
+        <script>
+          document.querySelectorAll('.mail-link').forEach(function (a) {
+            a.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d;
+          });
+        </script>
       </ul>
     </div>
   </div>

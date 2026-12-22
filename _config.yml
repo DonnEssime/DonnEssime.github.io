@@ -131,11 +131,15 @@ email: "donnesimon@gmail.com"
 ##################
 
 social:
-  # - title: "twitter"
   - title: "github"
+    label: "GitHub"
     url: "https://github.com/DonnEssime"
-  - title: "rss"
-    url: "/feed.xml"
+  - title: "linkedin"
+    label: "LinkedIn"
+    url: "https://www.linkedin.com/in/simon-donn%C3%A9-60070682/"
+  - title: "graduation-cap"
+    label: "Google Scholar"
+    url: "https://scholar.google.com/citations?user=c1LmfR0AAAAJ"
 
 ############
 # 404 page #
@@ -150,9 +154,8 @@ social:
 # Sections shown in the index page
 
 pages_list:
-  About: 'about'
+  Bio: 'about'
   Research: 'papers'
-  Contact: 'contact'
 
 # Exclusion list from the generated _site
 
