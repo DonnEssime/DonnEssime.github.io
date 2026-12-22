@@ -154,7 +154,7 @@ social:
 # Sections shown in the index page
 
 pages_list:
-  About: 'about'
+  Bio: 'about'
   Research: 'papers'
 
 # Exclusion list from the generated _site
