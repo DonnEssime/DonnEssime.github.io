@@ -5,6 +5,8 @@ authors: "Shimon Vainer, Mark Boss, Mathias Parger, Konstantin Kutsy, Dante De N
 comments: false
 ---
 
-We model PBR material images (albedo, roughness, metallic, bump) directly, instead of extracting them from generated RGB images. A new PBR model is tightly linked to a frozen RGB diffusion model, so it keeps the RGB model's generalisation despite the small PBR datasets, and stays compatible with e.g. IPAdapters. This is ongoing research.
+We generate PBR channel images (albedo, roughness, metallic, bump maps and others) directly, by tightly linking their generational model with a frozen RGB model that is outputting lit appearance.
+This has, in several instances, shown significant performance in extreme data scarcity: the joint dynamics of controlling the RGB through the PBR tower while extracting the RGB prior for the PBR outputs is both flexible and powerful.
+This technique has held up over all generational model families we have tried, and thanks to the frozen RGB model remains compatible out of the box with pre-trained adapters like IP-Adapters, LoRAs, or others.
 
 [Paper](https://arxiv.org/abs/2402.05919)
